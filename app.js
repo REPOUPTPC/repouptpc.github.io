@@ -35,8 +35,8 @@ function initMobileNav() {
 const DEFAULT_REPOS = [
   {
     name: 'proyecto-automatizacion',
-    html_url: 'https://github.com/REPOUPTPC/proyecto-automatizacion',
-    homepage: 'https://uptpc.github.io/proyecto-automatizacion/',
+    html_url: 'https://github.com/UPTPC/proyecto-automatizacion',
+    homepage: 'http://repositorio.uptpc.edu.ve/',
     has_pages: true,
     description: 'Sistema automatizado para la creación y estandarización de repositorios académicos e investigativos de la UPTPC.',
     language: 'JavaScript',
@@ -46,7 +46,7 @@ const DEFAULT_REPOS = [
   },
   {
     name: 'plataforma-investigacion-cyt',
-    html_url: 'https://github.com/REPOUPTPC/plataforma-investigacion-cyt',
+    html_url: 'https://github.com/UPTPC/plataforma-investigacion-cyt',
     homepage: null,
     has_pages: false,
     description: 'Recursos, proyectos y documentación de la Unidad de Ciencia y Tecnología de la UPTPC.',
@@ -57,7 +57,7 @@ const DEFAULT_REPOS = [
   },
   {
     name: 'plantillas-proyectos-uptpc',
-    html_url: 'https://github.com/REPOUPTPC/plantillas-proyectos-uptpc',
+    html_url: 'https://github.com/UPTPC/plantillas-proyectos-uptpc',
     homepage: null,
     has_pages: false,
     description: 'Plantillas oficiales para proyectos socio-integradores (PNF) y líneas de investigación institucional.',
@@ -68,7 +68,7 @@ const DEFAULT_REPOS = [
   },
   {
     name: 'lineas-investigacion-carabobo',
-    html_url: 'https://github.com/REPOUPTPC/lineas-investigacion-carabobo',
+    html_url: 'https://github.com/UPTPC/lineas-investigacion-carabobo',
     homepage: null,
     has_pages: false,
     description: 'Proyectos alineados con el Consejo Científico Estadal de Carabobo y la Gran Misión Ciencia y Tecnología.',
@@ -194,7 +194,7 @@ function renderRepos() {
 
     const repoUrl = repo.html_url && !String(repo.html_url).includes('.github.io') 
       ? repo.html_url 
-      : (repo.name ? `https://github.com/REPOUPTPC/${repo.name}` : 'https://github.com/REPOUPTPC');
+      : (repo.name ? `https://github.com/UPTPC/${repo.name}` : 'https://github.com/UPTPC');
 
     // Detect possible GitHub Pages URL for the repo
     let pagesUrl = null;

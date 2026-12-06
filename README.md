@@ -11,7 +11,7 @@
   **Unidad de Ciencia y Tecnología**
 
   [![Portal Principal](https://img.shields.io/badge/Portal_Web-repouptpc.github.io-024dba?style=for-the-badge&logo=github&logoColor=white)](https://repouptpc.github.io/)
-  [![Crear Repositorio](https://img.shields.io/badge/Generador-Crear_Repositorio-2563eb?style=for-the-badge&logo=rocket&logoColor=white)](https://uptpc.github.io/proyecto-automatizacion/)
+  [![Crear Repositorio](https://img.shields.io/badge/Generador-Crear_Repositorio-2563eb?style=for-the-badge&logo=rocket&logoColor=white)](http://repositorio.uptpc.edu.ve/)
   [![Sitio UPTPC](https://img.shields.io/badge/Sitio_Oficial-www.uptpc.edu.ve-003366?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.uptpc.edu.ve/)
 
   ---
@@ -34,7 +34,7 @@
 
 Invitamos a todos los estudiantes, profesores e investigadores de la **UPTPC** a utilizar nuestro sistema web de automatización para generar la estructura estandarizada de sus proyectos académicos e investigativos:
 
-* 🚀 **Plataforma de Automatización:** [https://uptpc.github.io/proyecto-automatizacion/](https://uptpc.github.io/proyecto-automatizacion/)
+* 🚀 **Plataforma de Automatización:** [http://repositorio.uptpc.edu.ve/](http://repositorio.uptpc.edu.ve/)
 * 📦 **Organización de Destino:** Los nuevos repositorios serán alojados oficialmente en **[https://github.com/UPTPC](https://github.com/UPTPC)**
 * 📖 **Guía y Manual de Usuario:** [Ver guía oficial en el Portal UPTPC](https://www.uptpc.edu.ve/ciencia-y-tecnolog%C3%ADa/repositorios-github)
 
@@ -45,7 +45,7 @@ Invitamos a todos los estudiantes, profesores e investigadores de la **UPTPC** a
 | Recurso | Descripción | Enlace |
 | :--- | :--- | :--- |
 | **Portal Principal** | Sitio web oficial desplegado en GitHub Pages | [repouptpc.github.io](https://repouptpc.github.io/) |
-| **Creador de Repos** | Asistente automatizado para nuevos proyectos | [proyecto-automatizacion](https://uptpc.github.io/proyecto-automatizacion/) |
+| **Creador de Repos** | Asistente automatizado para nuevos proyectos | [proyecto-automatizacion](http://repositorio.uptpc.edu.ve/) |
 | **Organización UPTPC** | Repositorio central de proyectos de la Universidad | [github.com/UPTPC](https://github.com/UPTPC) |
 | **Portal Web UPTPC** | Sitio institucional de la Universidad | [www.uptpc.edu.ve](https://www.uptpc.edu.ve/) |
 | **Instrucciones GitHub** | Tutorial detallado de uso y políticas | [Guía UPTPC](https://www.uptpc.edu.ve/ciencia-y-tecnolog%C3%ADa/repositorios-github) |
